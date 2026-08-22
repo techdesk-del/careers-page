@@ -3,6 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useState, useRef, useEffect } from "react";
+import UrbanGaonLogo from "@/components/UrbanGaonLogo";
 
 function UGLogo({ size = 40 }: { size?: number }) {
   return (
@@ -81,13 +82,14 @@ export default function HeroSection() {
       {/* ── NAVBAR inside hero ── */}
       <nav className="hero-navbar" aria-label="Main navigation">
         <Link href="/" className="hero-nav-logo" aria-label="UrbanGaon Home">
-          <UGLogo size={42} />
-          <div className="hero-nav-logo-text">
-            <span className="hero-nav-brand">
-              UrbanGaon<sup className="hero-nav-reg">®</sup>
-            </span>
-            <span className="hero-nav-sub">a perfect balance</span>
-          </div>
+          <Image
+            src="/urbangaon-header-white.png"
+            alt="UrbanGaon — a perfect balance"
+            width={180}
+            height={45}
+            priority
+            style={{ width: "auto", height: "42px", objectFit: "contain" }}
+          />
         </Link>
 
         <div className="hero-nav-right">

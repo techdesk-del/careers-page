@@ -1,29 +1,8 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 
-// Exact UrbanGaon logo from screenshots: blue circle + white house icon
-function UGLogo({ size = 36 }: { size?: number }) {
-  return (
-    <svg
-      width={size}
-      height={size}
-      viewBox="0 0 36 36"
-      fill="none"
-      xmlns="http://www.w3.org/2000/svg"
-      aria-hidden="true"
-    >
-      <circle cx="18" cy="18" r="18" fill="#2196F3" />
-      {/* House icon */}
-      <path
-        d="M18 9L8 18H11V27H16V21H20V27H25V18H28L18 9Z"
-        fill="white"
-      />
-    </svg>
-  );
-}
-
-// Search icon
 function SearchIcon() {
   return (
     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#555" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -37,11 +16,14 @@ export default function Navbar() {
   return (
     <nav className="navbar">
       <Link href="/" className="navbar-logo" aria-label="UrbanGaon Home">
-        <UGLogo size={38} />
-        <div className="navbar-logo-text">
-          <span className="brand-name">UrbanGaon<sup className="brand-reg">®</sup></span>
-          <span className="brand-sub">a perfect balance</span>
-        </div>
+        <Image
+          src="/urbangaon-exact-logo.png"
+          alt="UrbanGaon — a perfect balance"
+          width={180}
+          height={45}
+          priority
+          style={{ width: "auto", height: "40px", objectFit: "contain" }}
+        />
       </Link>
 
       <div className="navbar-right">

@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 
 // Same logo as Navbar
 function UGLogo({ size = 52 }: { size?: number }) {
@@ -90,11 +91,13 @@ export default function Footer() {
           {/* Brand column */}
           <div className="footer-brand">
             <Link href="/" className="footer-logo-wrap" aria-label="UrbanGaon Home">
-              <UGLogo size={52} />
-              <div className="footer-logo-text">
-                <span className="footer-brand-name">UrbanGaon<sup className="brand-reg-footer">®</sup></span>
-                <span className="footer-brand-sub">a perfect balance</span>
-              </div>
+              <Image
+                src="/urbangaon-exact-logo.png"
+                alt="UrbanGaon — a perfect balance"
+                width={200}
+                height={50}
+                style={{ width: "auto", height: "46px", objectFit: "contain" }}
+              />
             </Link>
 
             <div className="footer-contact-info">
